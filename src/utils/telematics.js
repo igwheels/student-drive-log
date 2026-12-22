@@ -2,6 +2,7 @@ import { Motion } from '@capacitor/motion';
 import { Capacitor } from '@capacitor/core';
 import { Filesystem, Directory, Encoding } from '@capacitor/filesystem';
 import { saveOrShareBlob } from './saveFile';
+import { safetyHapticsEnabled } from './haptics';
 import {
   THRESHOLDS,
   createTelematicsState,
@@ -17,8 +18,11 @@ const PREF_KEY = 'sdl_telematics';
 
 /**
  * localStorage 'sdl_telematics':
- *   (unset) / 'off' — no detection. setTelematicsEnabled(false) — Account's
- *                     "Driving-safety alerts" toggle unchecked — sets this.
+ *   (unset)         — follows Account's "Driving-safety alerts" toggle, which
+ *                     is on by default, so a new install detects from its
+ *                     first drive.
+ *   'off'           — no detection. setTelematicsEnabled(false) — that toggle
+ *                     unchecked — sets this.
  *   'on'            — detect, buzz, count. Set by that same toggle when
  *                     checked. Thresholds are still unverified (see
  *                     telematicsCore.js) — this only controls whether
@@ -36,6 +40,7 @@ const PREF_KEY = 'sdl_telematics';
 export function telematicsMode() {
   try {
     const v = localStorage.getItem(PREF_KEY);
+    if (v === null) return safetyHapticsEnabled() ? 'on' : 'off';
     return v === 'on' || v === 'debug' || v === 'capture' ? v : 'off';
   } catch {
     return 'off';
@@ -50,7 +55,7 @@ export function setTelematicsMode(mode) {
   try {
     localStorage.setItem(PREF_KEY, mode);
   } catch {
-    // Non-persistent is fine — it reverts to the 'off' default.
+    // Non-persistent is fine — it reverts to the unset default above.
   }
 }
 
