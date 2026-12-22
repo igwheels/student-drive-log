@@ -51,8 +51,8 @@ export default defineConfig(({ mode }) => {
           cleanupOutdatedCaches: true,
         },
         manifest: {
-          name: 'Student Drive Log',
-          short_name: 'Drive Log',
+          name: 'SteadySeat',
+          short_name: 'SteadySeat',
           description: "Log a student driver's supervised practice hours and export state DMV forms.",
           theme_color: '#0A2A5E',
           background_color: '#0A2A5E',

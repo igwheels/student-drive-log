@@ -15,7 +15,7 @@ export default function TermsOfUse() {
       <p className="legal-updated">Last updated: October 2026</p>
 
       <p>
-        These Terms of Use ("Terms") govern your use of Student Drive Log (the "Service"), operated
+        These Terms of Use ("Terms") govern your use of SteadySeat (the "Service"), operated
         by{' '}
         <a href="https://www.devworksllc.com" target="_blank" rel="noopener noreferrer">
           DevWorks LLC
@@ -74,7 +74,7 @@ export default function TermsOfUse() {
       </p>
       <p>
         Use of the Data from the Insurance Institute for Highway Safety does not constitute or
-        imply its endorsement, recommendation or approval of Student Drive Log or DevWorks, LLC.
+        imply its endorsement, recommendation or approval of SteadySeat or DevWorks, LLC.
       </p>
 
       <h3>5. Sharing dashboards with others</h3>

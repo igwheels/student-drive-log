@@ -7,7 +7,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
-	<string>Student Drive Log</string>
+	<string>SteadySeat</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -44,18 +44,18 @@
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>NSFaceIDUsageDescription</key>
-	<string>Student Drive Log can use Face ID to unlock the app instead of your password. This never replaces your account's password or changes who can sign in.</string>
+	<string>SteadySeat can use Face ID to unlock the app instead of your password. This never replaces your account's password or changes who can sign in.</string>
 	<!--
 	  Required by App Store validation (ITMS-90683): the background-geolocation
 	  plugin links location APIs that include "Always" authorization. The app
 	  itself only requests "When In Use" (see below) and never asks for Always.
 	-->
 	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
-	<string>Student Drive Log uses your location only while you are timing a practice drive, including if you switch to another app during the drive, to measure the distance driven and draw the route map on the saved log. It does not track you when no drive is being timed. You can decline and enter mileage by hand.</string>
+	<string>SteadySeat uses your location only while you are timing a practice drive, including if you switch to another app during the drive, to measure the distance driven and draw the route map on the saved log. It does not track you when no drive is being timed. You can decline and enter mileage by hand.</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string>Student Drive Log uses your location only while you are timing a practice drive, to measure the distance driven and draw the route map on the saved log. You can decline and enter mileage by hand.</string>
+	<string>SteadySeat uses your location only while you are timing a practice drive, to measure the distance driven and draw the route map on the saved log. You can decline and enter mileage by hand.</string>
 	<key>NSMotionUsageDescription</key>
-	<string>Student Drive Log reads motion sensors only while you are timing a practice drive, to spot hard braking and harsh turns and give the supervising adult a heads-up. This data stays on your device. You can decline and still time drives normally.</string>
+	<string>SteadySeat reads motion sensors only while you are timing a practice drive, to spot hard braking and harsh turns and give the supervising adult a heads-up. This data stays on your device. You can decline and still time drives normally.</string>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>

@@ -77,7 +77,7 @@ async function sendAlert(resend, subject, bodyLines) {
   const text = bodyLines.join('\n');
   const { error } = await resend.emails.send({
     to: NOTIFY_EMAIL,
-    from: `Student Drive Log IIHS Check <${FROM_EMAIL}>`,
+    from: `SteadySeat IIHS Check <${FROM_EMAIL}>`,
     replyTo: FROM_EMAIL,
     subject,
     text,
@@ -99,7 +99,7 @@ async function main() {
     fetched = parseIihsTable(html);
   } catch (e) {
     console.error('IIHS table check failed to run:', e);
-    await sendAlert(resend, 'Student Drive Log: IIHS table check FAILED to parse', [
+    await sendAlert(resend, 'SteadySeat: IIHS table check FAILED to parse', [
       'The monthly IIHS Graduated Licensing Laws check could not parse the table this month.',
       '',
       `Error: ${e.message}`,
@@ -126,7 +126,7 @@ async function main() {
 
   await sendAlert(
     resend,
-    `Student Drive Log: IIHS table changed (${changes.length} state${changes.length === 1 ? '' : 's'})`,
+    `SteadySeat: IIHS table changed (${changes.length} state${changes.length === 1 ? '' : 's'})`,
     [
       'IIHS updated their Graduated Licensing Laws table. The following no longer match ' +
         'src/data/stateRequirements.js:',
